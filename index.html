@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulação de Rede de Transmissão de Sinal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📶 Comparativo: Rede Antiga vs Dynamic Wave Network</h1>
+  <div class="container">
+    <div class="coluna">
+      <h2>Rede Antiga</h2>
+      <p><b>Fórmula:</b> P<sub>r</sub> = P<sub>t</sub> * (λ / (4πd))²</p>
+      <canvas id="canvasAntiga"></canvas>
+    </div>
+    <div class="coluna">
+      <h2>Rede Otimizada (Dynamic Wave Network)</h2>
+      <p><b>Nova Fórmula:</b> P<sub>r</sub> = (P<sub>t</sub> * (λ / (4πd))²) * (1 + α * e<sup>-βd</sup>)</p>
+      <canvas id="canvasNova"></canvas>
+    </div>
+  </div>
+
+  <div class="controles">
+    <label>Distância (m): <input type="range" id="distancia" min="10" max="1000" value="200"></label>
+    <span id="valorDistancia">200 m</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
